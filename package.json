@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "next": "16.4.2",
+    "next": "16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
@@ -19,10 +19,10 @@
     "@types/react": "19.0.10",
     "@types/react-dom": "19.0.4",
     "eslint": "9.31.0",
-    "eslint-config-next": "16.4.2",
-    "typescript": "6.0.3",
+    "eslint-config-next": "16.5.3",
+    "fast-glob": "file:vendor/next-eslint-glob",
     "tailwindcss": "4.1.11",
-    "fast-glob": "file:vendor/next-eslint-glob"
+    "typescript": "6.0.3"
   },
   "overrides": {
     "@next/eslint-plugin-next": {
